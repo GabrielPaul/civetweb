@@ -1763,7 +1763,7 @@ typedef struct SSL_CTX SSL_CTX;
 #if defined(WOLFSSL_VERSION)
 /* Additional defines for WolfSSL, see
  * https://github.com/civetweb/civetweb/issues/583 */
-#include "wolfssl_extras.inl"
+//#include "wolfssl_extras.inl"
 #endif
 
 #if defined(OPENSSL_IS_BORINGSSL)
